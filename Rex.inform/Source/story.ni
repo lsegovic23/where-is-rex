@@ -15,7 +15,7 @@ Maple Street is south of the Yard. The description is "A quiet street lined with
 
 The Bakery is west of Maple Street. The description is "The warm smell of fresh bread fills the air. The street is back to the east."
 
-The Shed is east of Maple Street. The description is "Mr. Novak's old shed, full of tools and dust. The street is back to the west."
+The Shed is east of Maple Street. The description is "Mr Novak's old shed, full of tools and dust. The street is back to the west."
 
 The Park is south of Maple Street. The description is "Tall trees, a few benches and a bicycle track. Maple Street is to the north and a forest path leads south."
 
@@ -81,3 +81,48 @@ The tennis ball is a thing. The description is "Rex's favourite ball, a bit chew
 Instead of examining or searching the bushes when the tennis ball is off-stage:
 	move the tennis ball to the Yard;
 	say "You push the branches aside and find Rex's tennis ball!"
+
+Trust relates various people to various people. The verb to trust means the trust relation.
+
+Ana is a woman in the Bakery. The description is "That is Ana, the baker. She is covered in flour and she is smilling."
+
+Mr Novak is a man in the Maple Street. Understand "neighbour" as Mr Novak. The description is "Your elderly neighbour. He is wearing a straw hat and a blue shirt."
+
+Filip is a man in the Park. Understand "boy" as Filip. The description is "A boy leaning on his bicycle."
+
+The loaf of bread is a thing. The description is "A warm loaf of bread."
+
+The sausage is a thing. The description is "A smoked sausage. Any dog would like to have a bite."
+
+Table of Conversations
+speaker	subject	reply
+Ana	"rex/dog"	"'A dog ran past my window. If you have a picture, show it to me.'"
+Ana	"sausage"	"'Sausages are for people I can rely on.'"
+Mr Novak	"rex/dog"	"'I saw something running south, but I can't see much without my glasses.'"
+Mr Novak	"glasses"	"'I lost them somewhere near the park.'"
+Mr Novak	"shed/key"	"'The key? I can't find it without my glasses.'"
+Filip	"rex/dog"	"'A dog? I heard barking beyond the forest.'"
+Filip	"glasses"	"'I found a pair. I might swap them for something fun.'"
+
+Instead of asking someone about something:
+	repeat through the Table of Conversations:
+		if the speaker entry is the noun and the topic understood includes the subject entry:
+			say "[reply entry][paragraph break]";
+			rule succeeds;
+		say "[The noun] shrugs.[paragraph break]";
+
+Instead of showing the dog photo to Ana:
+	if the loaf of bread is off-stage and Ana does not trust the player:
+		move the loaf of bread to the player;
+		say "'That's him! He ran towards the park. Could you take this bread to Mr Novak first?' Ana hands you a loaf.";
+	otherwise:
+		say "'Yes, that's your Rex,' says Ana."
+
+Instead of giving the loaf of bread to Mr Novak:
+	remove the loaf of bread from play;
+	now Ana trusts the player;
+	say "'Fresh bread from Ana! Thank you,' says Mr Novak."
+
+Every turn when the player is in the Bakery and Ana trusts the player and the sausage is off-stage:
+	move the sausage to the player;
+	say "'Mr Novak called to thank me,' says Ana. 'Here, take this sausage for your dog.'"
