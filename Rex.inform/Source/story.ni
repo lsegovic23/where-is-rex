@@ -33,8 +33,37 @@ After taking the backpack for the first time:
 
 The drawer is in Home. It is a closed and openable container. It is scenery. The description is "An old wooden drawer. Who knows what's inside?"
 
-Some bateries are in the drawer. The description is "Two fresh baterries at full charge."
+Some batteries are in the drawer. The description is "Two fresh batteries at full charge."
 
 A dog photo is in the drawer. Understand "photo" or "picture" as the dog photo. The printed name is "A photo of Rex". The description is "Rex with his tongue out, looking very happy."
 
-The flashlight is a device in Home. The flashlight can be loaded or unloaded. It is unloaded. The flashlight has a number called charge. The charge of the flashlight is 20. The description is "A small flashlight. It can be loaded with baterries."
+The flashlight is a device in Home. The flashlight can be loaded or unloaded. It is unloaded. The flashlight has a number called charge. The charge of the flashlight is 20. The description is "A small flashlight. It can be loaded with batteries."
+
+Check switching on the flashlight when the flashlight is unloaded:
+    say "Click. Nothing happens. The flashlight is out of power." instead;
+
+Instead of inserting the batteries into the flashlight:
+    now the flashlight is loaded;
+    remove the batteries from play;
+    say "You insert the batteries into the flashlight. It is now loaded and ready to use."
+
+Check switching on the flashlight when the flashlight is loaded:
+    now the flashlight is lit;
+    say "Click. The flashlight turns on, illuminating your surroundings." instead;
+
+Check switching off the flashlight when the flashlight is lit:
+    now the flashlight is unlit;
+    say "Click. The flashlight turns off." instead;
+
+Every turn when the flashlight is switched on:
+	decrement the charge of the flashlight;
+	if the charge of the flashlight is 5:
+		say "The flashlight is starting to flicker. The batteries are running out of power.";
+	if the charge of the flashlight is 0:
+		now the flashlight is switched off;
+		now the flashlight is unlit;
+		now the flashlight is unloaded;
+		now the charge of the flashlight is 20;
+		move the batteries to the drawer;
+		say "The flashlight goes out. The batteries are dead. There should be spare ones in the drawer back home.";
+
