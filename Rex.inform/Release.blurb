@@ -1,0 +1,61 @@
+! Blurb file created by Inform Inform 10.1.2 (build )
+
+status "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\HTML\CblorbModel.html" "c:\Users\lukas\Desktop\DP-Proj\Rex.inform\Build\StatusCblorb.html"
+
+
+! Identification
+
+project folder "c:\Users\lukas\Desktop\DP-Proj\Rex.inform"
+release to "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Release"
+
+! Blorb instructions
+
+storyfile leafname "Where is Rex.gblorb"
+storyfile "c:\Users\lukas\Desktop\DP-Proj\Rex.inform\Build\output.ulx" include
+ifiction "c:\Users\lukas\Desktop\DP-Proj\Rex.inform\Metadata.iFiction" include
+cover "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Miscellany\DefaultCover.jpg"
+picture 1 "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Miscellany\DefaultCover.jpg"
+release file "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Miscellany\DefaultCover.jpg"
+release file "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Miscellany\Small Cover.jpg"
+
+! Placeholder variables
+
+placeholder [IFID] = ""
+placeholder [RELEASE] = "1"
+placeholder [YEAR] = "2026"
+placeholder [TITLE] = "Where is Rex"
+placeholder [AUTHOR] = "Luka Segovic"
+placeholder [BLURB] = "A work of interactive fiction."
+
+! Other material to release
+
+auxiliary "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Miscellany\IntroductionToIF.pdf" "Introduction to IF" "--"
+
+! Website instructions
+
+placeholder [ENCODEDSTORYFILE] = "Where is Rex.gblorb.js"
+template path "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Templates"
+template path "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Templates"
+template path "C:\Users\lukas\Documents\Inform\Templates"
+template path "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Templates"
+placeholder [INTERPRETERSCRIPTS] = " "
+interpreter "Quixe" "g"
+base64 "c:\Users\lukas\Desktop\DP-Proj\Rex.inform\Build\output.ulx" to "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Release\interpreter\Where is Rex.gblorb.js"
+
+! Website instructions
+
+template path "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Templates"
+template path "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Templates"
+template path "C:\Users\lukas\Documents\Inform\Templates"
+template path "c:\Users\lukas\AppData\Roaming\Code\User\globalStorage\opcodeasm.informant\toolchains\informant-toolchain-windows-x64-10.1.2c\PACKAGE\Templates"
+css
+website "Standard"
+status instruction ||&nbsp;<a href="source:story.ni#line3"><img border=0 src=inform:/doc_images/Reveal.png></a>||
+status instruction ||&nbsp;<a href="source:story.ni#line4"><img border=0 src=inform:/doc_images/Reveal.png></a>||
+status instruction ||&nbsp;<a href="source:story.ni#line5"><img border=0 src=inform:/doc_images/Reveal.png></a>||
+status alternative ||Using 'Release along with cover art', to provide something more distinctive than the default artwork above&nbsp;<a href=inform:/doc401.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with a file of "Such-and-Such" called "whatever.pdf"', perhaps to add a manual, or a welcoming note&nbsp;<a href=inform:/doc399.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the source text'&nbsp;<a href=inform:/doc410.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with a solution'&nbsp;<a href=inform:/doc409.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the library card'&nbsp;<a href=inform:/doc410.html><img border=0 src=inform:/doc_images/help.png></a>||
+status alternative ||Using 'Release along with the introductory postcard'&nbsp;<a href=inform:/doc402.html><img border=0 src=inform:/doc_images/help.png></a>||
