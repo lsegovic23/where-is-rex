@@ -95,7 +95,7 @@ The loaf of bread is a thing. The description is "A warm loaf of bread."
 The sausage is a thing. The description is "A smoked sausage. Any dog would like to have a bite."
 
 Table of Conversations
-speaker	subject	reply
+speaker	topic	reply
 Ana	"rex/dog"	"'A dog ran past my window. If you have a picture, show it to me.'"
 Ana	"sausage"	"'Sausages are for people I can rely on.'"
 Mr Novak	"rex/dog"	"'I saw something running south, but I can't see much without my glasses.'"
@@ -106,10 +106,10 @@ Filip	"glasses"	"'I found a pair. I might swap them for something fun.'"
 
 Instead of asking someone about something:
 	repeat through the Table of Conversations:
-		if the speaker entry is the noun and the topic understood includes the subject entry:
+		if the speaker entry is the noun and the topic understood includes the topic entry:
 			say "[reply entry][paragraph break]";
 			rule succeeds;
-		say "[The noun] shrugs.[paragraph break]";
+	say "[The noun] shrugs.";
 
 Instead of showing the dog photo to Ana:
 	if the loaf of bread is off-stage and Ana does not trust the player:
