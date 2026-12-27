@@ -7,7 +7,7 @@ Release along with the introductory booklet.
 When play begins:
 	say "It is late afternoon. You come home and find the garden gate wide open. Rex is gone! You have to find him before dark."
 
-Home is a room. The description is "Your cosy home. Rex's empty basket is by the wall. The yard is to the south."
+Home is a room. The description is "Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south."
 
 The Yard is south of Home. The description is "A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north."
 
@@ -25,7 +25,7 @@ Old Mill is south of Forest Path. The description is "An abandoned mill with a b
 
 The carrying capacity of the player is 3.
 
-The backpack is a container in Home. It is wearable. The description is "Your old backpack. There is plenty of room inside."
+The backpack is a player's holdall in Home. It is wearable. The description is "Your old backpack. There is plenty of room inside."
 
 After taking the backpack for the first time:
     now the player wears the backpack;
@@ -35,7 +35,7 @@ The drawer is in Home. It is a closed and openable container. It is scenery. The
 
 Some batteries are in the drawer. The description is "Two fresh batteries at full charge."
 
-A dog photo is in the drawer. Understand "photo" or "picture" as the dog photo. The printed name is "A photo of Rex". The description is "Rex with his tongue out, looking very happy."
+A dog photo is in the drawer. Understand "photo" or "picture" as the dog photo. The printed name is "photo of Rex". The description is "Rex with his tongue out, looking very happy."
 
 The flashlight is a device in Home. The flashlight can be loaded or unloaded. It is unloaded. The flashlight has a number called charge. The charge of the flashlight is 20. The description is "A small flashlight. It can be loaded with batteries."
 
@@ -47,14 +47,17 @@ Instead of inserting the batteries into the flashlight:
     remove the batteries from play;
     say "You insert the batteries into the flashlight. It is now loaded and ready to use."
 
-Check switching on the flashlight when the flashlight is loaded:
-    now the flashlight is lit;
-    say "Click. The flashlight turns on, illuminating your surroundings." instead;
+Carry out switching on the flashlight:
+	now the flashlight is lit.
 
-Check switching off the flashlight when the flashlight is lit:
-    now the flashlight is unlit;
-    say "Click. The flashlight turns off." instead;
+After switching on the flashlight:
+	say "Click. The flashlight turns on, illuminating your surroundings."
 
+Carry out switching off the flashlight:
+	now the flashlight is unlit.
+
+After switching off the flashlight:
+	say "Click. The flashlight turns off."
 Every turn when the flashlight is switched on:
 	decrement the charge of the flashlight;
 	if the charge of the flashlight is 5:
