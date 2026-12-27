@@ -15,11 +15,11 @@ Maple Street is south of the Yard. The description is "A quiet street lined with
 
 The Bakery is west of Maple Street. The description is "The warm smell of fresh bread fills the air. The street is back to the east."
 
-The Shed is east of Maple Street. The description is "Mr Novak's old shed, full of tools and dust. The street is back to the west."
+The Shed is a room. The description is "Mr Novak's old shed, full of tools and dust. The street is back to the west."
 
 The Park is south of Maple Street. The description is "Tall trees, a few benches and a bicycle track. Maple Street is to the north and a forest path leads south."
 
-Forest Path is south of the Park. The description is "A narrow path between dark trees. A small wooden bridge crosses a stream to the south. The park is to the north."
+Forest Path is south of the Park. The description is "A narrow path between dark trees. [if the bridge is broken]The wooden bridge to the south is broken[otherwise]A plank now covers the gap in the bridge to the south[end if]. The park is to the north."
 
 Old Mill is south of Forest Path. The description is "An abandoned mill with a broken wheel. The path back is to the north."
 
@@ -126,3 +126,36 @@ Instead of giving the loaf of bread to Mr Novak:
 Every turn when the player is in the Bakery and Ana trusts the player and the sausage is off-stage:
 	move the sausage to the player;
 	say "'Mr Novak called to thank me,' says Ana. 'Here, take this sausage for your dog.'"
+
+The shed door is a door. It is east of Maple Street and west of the Shed. It is scenery and locked. The shed key unlocks it. The description of the door is "A rusty old door. It is locked."
+The shed key is a thing. The description is "A small rusty key."
+The reading glasses are a thing. The reading glasses are plural-named. The description is "Mr Novak's reading glasses."
+The wooden plank is a thing. The wooden plank is in the Shed. The description is "A long, solid plank."
+The bridge is scenery in Forest Path. The bridge can be broken or repaired. The bridge is broken. The description is "[if the bridge is broken]Several boards are missing. You need something long and solid.[otherwise]It looks safe enough to walk on.[end if]"
+
+Instead of giving the tennis ball to Filip:
+	remove the tennis ball from play;
+	move the reading glasses to the player;
+	say "'Cool ball!' Filip hands you the glasses he found."
+
+Instead of giving the reading glasses to Mr Novak:
+	remove the reading glasses from play;
+	move the shed key to the player;
+	say "'Now i can see! Here is the key to my shed. Take whatever you need.'"
+
+Repairing is an action applying to one thing. Understand "repair [something]" or "fix [something]" as repairing.
+
+Check repairing:
+	if the noun is not the bridge, say "There is nothing to repair there." instead;
+	if the bridge is repaired, say "The bridge is already repaired." instead;
+	if the player does not enclose the wooden plank, say "You need something to cover the gap." instead;
+
+Carry out repairing:
+	now the bridge is repaired;
+	remove the wooden plank from play.
+
+Report repairing:
+	say "You place the plank over the gap in the bridge. It looks safe enough to walk on now."
+
+Instead of going south from Forest Path when the bridge is broken:
+	say "The bridge is broken. You will fall into the stream."
