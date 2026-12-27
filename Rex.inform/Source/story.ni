@@ -67,3 +67,14 @@ Every turn when the flashlight is switched on:
 		move the batteries to the drawer;
 		say "The flashlight goes out. The batteries are dead. There should be spare ones in the drawer back home.";
 
+The Shed is dark.
+
+A leash is in the Yard. The description is "Rex's red leash."
+
+Some bushes are in the Yard. They are scenery. Understand "bush" as the bushes. The description is "Thick green bushes."
+
+The tennis ball is a thing. The description is "Rex's favourite ball, a bit chewed."
+
+Instead of examining or searching the bushes when the tennis ball is off-stage:
+	move the tennis ball to the Yard;
+	say "You push the branches aside and find Rex's tennis ball!"
