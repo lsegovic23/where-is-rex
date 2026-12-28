@@ -230,3 +230,43 @@ Every turn when Filip does not carry the tennis ball and the remainder after div
 		if the player can see Filip, say "Filip turns his bicycle and rides off to the south.";
 		move Filip to the Park;
 	if the player can see Filip, say "Filip rides up on his bicycle"
+
+Hinting is an action out of world applying to nothing.
+Understand "hint" or "hints" as hinting.
+
+Carry out hinting: 
+	if the Rex is leashed:
+		say "Take Rex home.";
+	otherwise if the bridge is repaired:
+		if Rex is scared:
+			say "Rex is scared. Food might calm him down.";
+		otherwise:
+			say "Rex is calm now. You need his leash.";
+	otherwise if the player encloses the wooden plank:
+		say "That plank could cover the gap in the bridge.";
+	otherwise if the shed key is not off-stage:
+		say "Mr Novak's shed is dark. Take a working flashlight.";
+	otherwise if the reading glasses are not off-stage:
+		say "Somebody can't see without those glasses.";
+	otherwise if Ana trusts the player:
+		if the tennis ball is off-stage:
+			say "Something may be hiding in the bushes in your yard.";
+		otherwise:
+			say "Filip might swap the glasses for something fun.";
+	otherwise if the loaf of bread is not off-stage:
+		say "Mr Novak is waiting for his bread.";
+	otherwise:
+		say "Ana in the bakery might recognise Rex from a photo."
+
+Asking for help is an action out of world applying to nothing.
+Understand "help" or "manual" or "info" as asking for help.
+
+Carry out asking for help:
+	say "Move: n, s, e, w. Look: look, x [bracket]something[close bracket]. Items: take, drop, open, i. Other: hint, wait (z).";
+	if the player encloses the dog photo:
+		say "You can also: show [bracket]something[close bracket] to [bracket]someone[close bracket].";
+	if the location is the Bakery or the location is Maple Street or the location is the Park:
+		say "People: ask [bracket]someone[close bracket] about [bracket]something[close bracket], give [bracket]something[close bracket] to [bracket]someone[close bracket].";
+	if the player is in Forest Path and the bridge is broken:
+		say "Here you could try: repair bridge."
+
