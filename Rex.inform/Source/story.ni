@@ -134,7 +134,7 @@ The wooden plank is a thing. The wooden plank is in the Shed. The description is
 The bridge is scenery in Forest Path. The bridge can be broken or repaired. The bridge is broken. The description is "[if the bridge is broken]Several boards are missing. You need something long and solid.[otherwise]It looks safe enough to walk on.[end if]"
 
 Instead of giving the tennis ball to Filip:
-	remove the tennis ball from play;
+	move the tennis ball to Filip;
 	move the reading glasses to the player;
 	say "'Cool ball!' Filip hands you the glasses he found."
 
@@ -166,7 +166,7 @@ Instead of taking Rex:
 	say "Rex is too big to carry."
 
 Instead of giving the sausage to Rex:
-	remove sausage from play;
+	move the sausage to Rex;
 	now Rex is calm;
 	say "Rex happily takes the sausage and wags his tail. He is not scared anymore."
 
@@ -195,7 +195,7 @@ Every turn when Rex is leashed and the location of Rex is not the location of th
 When play begins:
 	now the time of day is 5:00 PM;
 	now the right hand status line is "[time of day]".
-	
+
 Every turn:
 	increase the time of day by 1 minute;
 
@@ -221,3 +221,12 @@ Every turn:
 			end the story finally saying "You brought Rex home before dark!";
 		otherwise:
 			end the story finally saying "Rex is home safe, although it is already night."
+
+Every turn when Filip does not carry the tennis ball and the remainder after dividing the turn count by 4 is 0:
+	if the location of Filip is the Park:
+		if the player can see Filip, say "Filip hops on hib bicycle and rides off to the north.";
+		move Filip to Maple Street;
+	otherwise:
+		if the player can see Filip, say "Filip turns his bicycle and rides off to the south.";
+		move Filip to the Park;
+	if the player can see Filip, say "Filip rides up on his bicycle"
