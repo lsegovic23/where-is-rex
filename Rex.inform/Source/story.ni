@@ -24,16 +24,28 @@ Figure of Maple Street is the file "ulica.jpg".
 After going to Maple Street for the first time:
 	display Figure of Maple Street;
 	continue the action.
-	
+
 The Bakery is west of Maple Street. The description is "The warm smell of fresh bread fills the air. The street is back to the east."
+After going to the Bakery for the first time:
+	display the Figure of Bakery;
+	continue the action.
 
 The Shed is a room. The description is "Mr Novak's old shed, full of tools and dust. The street is back to the west."
 
 The Park is south of Maple Street. The description is "Tall trees, a few benches and a bicycle track. Maple Street is to the north and a forest path leads south."
+After going to the Park for the first time:
+	display the Figure of Park;
+	continue the action.
 
 Forest Path is south of the Park. The description is "A narrow path between dark trees. [if the bridge is broken]The wooden bridge to the south is broken[otherwise]A plank now covers the gap in the bridge to the south[end if]. The park is to the north."
+After going to Forest Path for the first time:
+	display the Figure of Broken Bridge;
+	continue the action.
 
 Old Mill is south of Forest Path. The description is "An abandoned mill with a broken wheel. The path back is to the north."
+After going to Old Mill for the first time:
+	display the Figure of Old Mill;
+	continue the action.
 
 The carrying capacity of the player is 3.
 
@@ -87,8 +99,14 @@ Every turn when the flashlight is switched on:
 		say "The flashlight goes out. The batteries are dead. There should be spare ones in the drawer back home.";
 
 The Shed is dark.
+Shed seen is a truth state that varies.
 
-A leash is in the Yard. The description is "Rex's red leash."
+Every turn when the location is the Shed and Shed seen is false:
+	unless in darkness:
+		now Shed seen is true;
+		display the Figure of Shed.
+
+A leash is in the Yard. The description is "Rex's leash."
 
 Some bushes are in the Yard. They are scenery. Understand "bush" as the bushes. The description is "Thick green bushes."
 
@@ -100,7 +118,7 @@ Instead of examining or searching the bushes when the tennis ball is off-stage:
 
 Trust relates various people to various people. The verb to trust means the trust relation.
 
-Ana is a woman in the Bakery. The description is "That is Ana, the baker. She is covered in flour and she is smilling."
+Ana is a woman in the Bakery. The description is "That is Ana, the baker. She is covered in flour and she is smiling."
 
 Mr Novak is a man in the Maple Street. Understand "neighbour" as Mr Novak. The description is "Your elderly neighbour. He is wearing a straw hat and a blue shirt."
 
@@ -143,7 +161,7 @@ Every turn when the player is in the Bakery and Ana trusts the player and the sa
 	move the sausage to the player;
 	say "'Mr Novak called to thank me,' says Ana. 'Here, take this sausage for your dog.'"
 
-The shed door is a door. It is east of Maple Street and west of the Shed. It is scenery and locked. The shed key unlocks it. The description of the door is "A rusty old door. It is locked."
+The shed door is a door. It is east of Maple Street and west of the Shed. It is scenery and locked. The description of shed door is "A rusty old door.[if the shed door is locked] It is locked.[end if]". The shed key unlocks it. 
 The shed key is a thing. The description is "A small rusty key."
 The reading glasses are a thing. The reading glasses are plural-named. The description is "Mr Novak's reading glasses."
 The wooden plank is a thing. The wooden plank is in the Shed. The description is "A long, solid plank."
@@ -157,7 +175,7 @@ Instead of giving the tennis ball to Filip:
 Instead of giving the reading glasses to Mr Novak:
 	remove the reading glasses from play;
 	move the shed key to the player;
-	say "'Now i can see! Here is the key to my shed. Take whatever you need.'"
+	say "'Now I can see! Here is the key to my shed. Take whatever you need.'"
 
 Repairing is an action applying to one thing. Understand "repair [something]" or "fix [something]" as repairing.
 
@@ -171,10 +189,11 @@ Carry out repairing:
 	remove the wooden plank from play.
 
 Report repairing:
+	display the Figure of Fixed Bridge;
 	say "You place the plank over the gap in the bridge. It looks safe enough to walk on now."
 
 Instead of going south from Forest Path when the bridge is broken:
-	say "The bridge is broken. You will fall into the stream."
+	say "The bridge is broken. You would fall into the stream."
 
 Rex is a male animal in Old Mill. Understand "dog" as Rex. Rex can be scared or calm. Rex is scared. Rex can be leashed or loose. Rex is loose. The description of Rex is "[if Rex is scared]Rex is scared and whimpering. He is looking at you with sad eyes.[otherwise]Rex is wagging his tail and looking at you with happy eyes.[end if]"
 
@@ -184,6 +203,7 @@ Instead of taking Rex:
 Instead of giving the sausage to Rex:
 	move the sausage to Rex;
 	now Rex is calm;
+	display the Figure of Happy Rex;
 	say "Rex happily takes the sausage and wags his tail. He is not scared anymore."
 
 Leashing is an action applying to one thing. Understand "leash [something]" or "put leash on [something]" as leashing.
@@ -231,21 +251,24 @@ When Nightfall begins:
 
 Every turn:
 	if the time of day is after 7:59 PM:
+		display the Figure of Lost Rex;
 		end the story saying "It's too late. Rex is lost for the night.";
 	otherwise if the Rex is leashed and the player is in Home:
 		if the time of day is before 7:00 PM:
+			display the Figure of Home Safe;
 			end the story finally saying "You brought Rex home before dark!";
 		otherwise:
+			display the Figure of Night Return;
 			end the story finally saying "Rex is home safe, although it is already night."
 
 Every turn when Filip does not carry the tennis ball and the remainder after dividing the turn count by 4 is 0:
 	if the location of Filip is the Park:
-		if the player can see Filip, say "Filip hops on hib bicycle and rides off to the north.";
+		if the player can see Filip, say "Filip hops on his bicycle and rides off to the north.";
 		move Filip to Maple Street;
 	otherwise:
 		if the player can see Filip, say "Filip turns his bicycle and rides off to the south.";
 		move Filip to the Park;
-	if the player can see Filip, say "Filip rides up on his bicycle"
+	if the player can see Filip, say "Filip rides up on his bicycle."
 
 Hinting is an action out of world applying to nothing.
 Understand "hint" or "hints" as hinting.
@@ -255,7 +278,10 @@ Carry out hinting:
 		say "Take Rex home.";
 	otherwise if the bridge is repaired:
 		if Rex is scared:
-			say "Rex is scared. Food might calm him down.";
+			if the player encloses the sausage:
+				say "Rex is scared. You can give him the sausage.";
+			otherwise:
+				say "Rex is scared. Food might calm him down. Ana may help.";
 		otherwise:
 			say "Rex is calm now. You need his leash.";
 	otherwise if the player encloses the wooden plank:
@@ -286,3 +312,13 @@ Carry out asking for help:
 	if the player is in Forest Path and the bridge is broken:
 		say "Here you could try: repair bridge."
 
+Figure of Happy Rex is the file "rex_sretan.jpg".
+Figure of Fixed Bridge is the file "popravljeni_most.jpg".
+Figure of Home Safe is the file "prije_mraka.jpg".
+Figure of Night Return is the file "tokom_mraka.jpg".
+Figure of Lost Rex is the file "nema_rexa.jpg".
+Figure of Broken Bridge is the file "polomljen_most.jpg".
+Figure of Park is the file "park.jpg".
+Figure of Old Mill is the file "mlin.jpg".
+Figure of Bakery is the file "pekara.jpg".
+Figure of Shed is the file "spremiste.jpg".

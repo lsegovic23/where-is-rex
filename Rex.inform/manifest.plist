@@ -12,6 +12,26 @@
             <string>Figures\ulica.jpg</string>
             <key>6</key>
             <string>Figures\ladica.jpg</string>
+            <key>7</key>
+            <string>Figures\rex_sretan.jpg</string>
+            <key>8</key>
+            <string>Figures\popravljeni_most.jpg</string>
+            <key>9</key>
+            <string>Figures\prije_mraka.jpg</string>
+            <key>10</key>
+            <string>Figures\tokom_mraka.jpg</string>
+            <key>11</key>
+            <string>Figures\nema_rexa.jpg</string>
+            <key>12</key>
+            <string>Figures\polomljen_most.jpg</string>
+            <key>13</key>
+            <string>Figures\park.jpg</string>
+            <key>14</key>
+            <string>Figures\mlin.jpg</string>
+            <key>15</key>
+            <string>Figures\pekara.jpg</string>
+            <key>16</key>
+            <string>Figures\spremiste.jpg</string>
         </dict>
     </dict>
 </plist>
