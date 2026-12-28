@@ -40,6 +40,7 @@ After going to the Park for the first time:
 Forest Path is south of the Park. The description is "A narrow path between dark trees. [if the bridge is broken]The wooden bridge to the south is broken[otherwise]A plank now covers the gap in the bridge to the south[end if]. The park is to the north."
 After going to Forest Path for the first time:
 	display the Figure of Broken Bridge;
+	play the Sound of Barking;
 	continue the action.
 
 Old Mill is south of Forest Path. The description is "An abandoned mill with a broken wheel. The path back is to the north."
@@ -190,6 +191,7 @@ Carry out repairing:
 
 Report repairing:
 	display the Figure of Fixed Bridge;
+	play the Sound of Hammering;
 	say "You place the plank over the gap in the bridge. It looks safe enough to walk on now."
 
 Instead of going south from Forest Path when the bridge is broken:
@@ -204,6 +206,7 @@ Instead of giving the sausage to Rex:
 	move the sausage to Rex;
 	now Rex is calm;
 	display the Figure of Happy Rex;
+	play the Sound of Breathing;
 	say "Rex happily takes the sausage and wags his tail. He is not scared anymore."
 
 Leashing is an action applying to one thing. Understand "leash [something]" or "put leash on [something]" as leashing.
@@ -322,3 +325,6 @@ Figure of Park is the file "park.jpg".
 Figure of Old Mill is the file "mlin.jpg".
 Figure of Bakery is the file "pekara.jpg".
 Figure of Shed is the file "spremiste.jpg".
+Sound of Barking is the file "lavez.aiff".
+Sound of Breathing is the file "rex_disanje.aiff".
+Sound of Hammering is the file "cekic.aiff".

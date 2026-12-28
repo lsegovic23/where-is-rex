@@ -31,6 +31,9 @@ picture 13 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Figures\park.jpg"
 picture 14 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Figures\mlin.jpg"
 picture 15 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Figures\pekara.jpg"
 picture 16 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Figures\spremiste.jpg"
+sound 17 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Sounds\lavez.aiff"
+sound 18 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Sounds\rex_disanje.aiff"
+sound 19 "c:\Users\lukas\Desktop\DP-Proj\Rex.materials\Sounds\cekic.aiff"
 
 ! Placeholder variables
 

@@ -33,5 +33,14 @@
             <key>16</key>
             <string>Figures\spremiste.jpg</string>
         </dict>
+        <key>Sounds</key>
+        <dict>
+            <key>17</key>
+            <string>Sounds\lavez.aiff</string>
+            <key>18</key>
+            <string>Sounds\rex_disanje.aiff</string>
+            <key>19</key>
+            <string>Sounds\cekic.aiff</string>
+        </dict>
     </dict>
 </plist>
