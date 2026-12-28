@@ -10,13 +10,21 @@ When play begins:
 Home is a room. The description is "Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south."
 Figure of Home is the file "soba.jpg".
 After looking in Home for the first time:
-	display the Figure of Home;
+	display Figure of Home;
 	continue the action.
 
 The Yard is south of Home. The description is "A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north."
+Figure of Yard is the file "vrt.jpg".
+After going to the Yard for the first time:
+	display Figure of Yard;
+	continue the action.
 
 Maple Street is south of the Yard. The description is "A quiet street lined with old maples. You can see the bakery to the west, your neighbour's shed to the east and the park to the south. Your yard is to the north."
-
+Figure of Maple Street is the file "ulica.jpg".
+After going to Maple Street for the first time:
+	display Figure of Maple Street;
+	continue the action.
+	
 The Bakery is west of Maple Street. The description is "The warm smell of fresh bread fills the air. The street is back to the east."
 
 The Shed is a room. The description is "Mr Novak's old shed, full of tools and dust. The street is back to the west."
