@@ -159,3 +159,39 @@ Report repairing:
 
 Instead of going south from Forest Path when the bridge is broken:
 	say "The bridge is broken. You will fall into the stream."
+
+Rex is a male animal in Old Mill. Understand "dog" as Rex. Rex can be scared or calm. Rex is scared. Rex can be leashed or loose. Rex is loose. The description of Rex is "[if Rex is scared]Rex is scared and whimpering. He is looking at you with sad eyes.[otherwise]Rex is wagging his tail and looking at you with happy eyes.[end if]"
+
+Instead of taking Rex:
+	say "Rex is too big to carry."
+
+Instead of giving the sausage to Rex:
+	remove sausage from play;
+	now Rex is calm;
+	say "Rex happily takes the sausage and wags his tail. He is not scared anymore."
+
+Leashing is an action applying to one thing. Understand "leash [something]" or "put leash on [something]" as leashing.
+
+Check leashing:
+	if the noun is not Rex, say "That does not need a leash." instead;
+	if Rex is leashed, say "Rex is already on a leash." instead;
+	if the player does not enclose the leash, say "You don't have the leash with you." instead;
+	if Rex is scared, say "Rex backs away. He is too scared." instead;
+
+Carry out leashing:
+	now Rex is leashed;
+	remove the leash from play;
+
+Report leashing:
+	say "You clip the leash to Rex's collar. Let's go home!"
+
+Instead of putting the leash on Rex:
+	try leashing Rex.
+
+Every turn when Rex is leashed and the location of Rex is not the location of the player:
+	move Rex to the location of the player;
+	say "Rex follows you, wagging his tail."
+
+Every turn when Rex is leashed and the player is in Home:
+	end the story finally saying "You brought Rex home!"
+	
