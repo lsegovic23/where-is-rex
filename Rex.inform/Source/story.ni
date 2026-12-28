@@ -325,6 +325,6 @@ Figure of Park is the file "park.jpg".
 Figure of Old Mill is the file "mlin.jpg".
 Figure of Bakery is the file "pekara.jpg".
 Figure of Shed is the file "spremiste.jpg".
-Sound of Barking is the file "lavez.aiff".
-Sound of Breathing is the file "rex_disanje.aiff".
-Sound of Hammering is the file "cekic.aiff".
+Sound of Barking is the file "lavez.ogg".
+Sound of Breathing is the file "rex_disanje.ogg".
+Sound of Hammering is the file "cekic.ogg".

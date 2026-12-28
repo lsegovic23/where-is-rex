@@ -36,11 +36,11 @@
         <key>Sounds</key>
         <dict>
             <key>17</key>
-            <string>Sounds\lavez.aiff</string>
+            <string>Sounds\lavez.ogg</string>
             <key>18</key>
-            <string>Sounds\rex_disanje.aiff</string>
+            <string>Sounds\rex_disanje.ogg</string>
             <key>19</key>
-            <string>Sounds\cekic.aiff</string>
+            <string>Sounds\cekic.ogg</string>
         </dict>
     </dict>
 </plist>

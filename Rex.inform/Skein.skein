@@ -1,9 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Skein rootNode="node-0">
+<Skein rootNode="node-1">
   <generator>Windows Inform 10.1.2</generator>
-  <item nodeId="node-0">
+  <item nodeId="node-1">
     <command xml:space="preserve">Rex</command>
-    <result xml:space="preserve"></result>
+    <result xml:space="preserve">It is late afternoon. You come home and find the garden gate wide open. Rex is gone! You have to find him before dark.&#x000A;&#x000A;Where is Rex&#x000A;An Interactive Fiction by Luka Segovic&#x000A;Release 1 / Serial number 261229 / Inform 7 v10.1.2 / D&#x000A;&#x000A;Home&#x000A;Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south.&#x000A;&#x000A;You can see a backpack (empty) and a flashlight here.&#x000A;&#x000A;&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-2"/>
+      <child nodeId="node-13"/>
+    </children>
+  </item>
+  <item nodeId="node-2">
+    <command xml:space="preserve">look</command>
+    <result xml:space="preserve">Home&#x000A;Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south.&#x000A;&#x000A;You can see a backpack (empty) and a flashlight here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-3"/>
+    </children>
+  </item>
+  <item nodeId="node-3">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Yard&#x000A;A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north.&#x000A;&#x000A;You can see a leash here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-4"/>
+    </children>
+  </item>
+  <item nodeId="node-4">
+    <command xml:space="preserve">l</command>
+    <result xml:space="preserve">Yard&#x000A;A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north.&#x000A;&#x000A;You can see a leash here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-5"/>
+    </children>
+  </item>
+  <item nodeId="node-5">
+    <command xml:space="preserve">n</command>
+    <result xml:space="preserve">Home&#x000A;Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south.&#x000A;&#x000A;You can see a backpack (empty) and a flashlight here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-6"/>
+    </children>
+  </item>
+  <item nodeId="node-6">
+    <command xml:space="preserve">l</command>
+    <result xml:space="preserve">Home&#x000A;Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south.&#x000A;&#x000A;You can see a backpack (empty) and a flashlight here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-7"/>
+    </children>
+  </item>
+  <item nodeId="node-7">
+    <command xml:space="preserve">open drawer</command>
+    <result xml:space="preserve">You open the drawer, revealing some batteries and a photo of Rex.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-8"/>
+    </children>
+  </item>
+  <item nodeId="node-8">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Yard&#x000A;A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north.&#x000A;&#x000A;You can see a leash here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-9"/>
+    </children>
+  </item>
+  <item nodeId="node-9">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Maple Street&#x000A;A quiet street lined with old maples. You can see the bakery to the west, your neighbour's shed to the east and the park to the south. Your yard is to the north.&#x000A;&#x000A;You can see Filip and Mr Novak here.&#x000A;&#x000A;Filip turns his bicycle and rides off to the south.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-10"/>
+    </children>
+  </item>
+  <item nodeId="node-10">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Park&#x000A;Tall trees, a few benches and a bicycle track. Maple Street is to the north and a forest path leads south.&#x000A;&#x000A;You can see Filip here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-11"/>
+    </children>
+  </item>
+  <item nodeId="node-11">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Forest Path&#x000A;A narrow path between dark trees. The wooden bridge to the south is broken. The park is to the north.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-12"/>
+    </children>
+  </item>
+  <item nodeId="node-12">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">The bridge is broken. You would fall into the stream.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+  </item>
+  <item nodeId="node-13">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Yard&#x000A;A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north.&#x000A;&#x000A;You can see a leash here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-14"/>
+    </children>
+  </item>
+  <item nodeId="node-14">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Maple Street&#x000A;A quiet street lined with old maples. You can see the bakery to the west, your neighbour's shed to the east and the park to the south. Your yard is to the north.&#x000A;&#x000A;You can see Mr Novak here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-15"/>
+    </children>
+  </item>
+  <item nodeId="node-15">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Park&#x000A;Tall trees, a few benches and a bicycle track. Maple Street is to the north and a forest path leads south.&#x000A;&#x000A;You can see Filip here.&#x000A;&#x000A;&gt;</result>
+    <commentary xml:space="preserve"></commentary>
+    <changed>NO</changed>
+    <children>
+      <child nodeId="node-16"/>
+    </children>
+  </item>
+  <item nodeId="node-16">
+    <command xml:space="preserve">s</command>
+    <result xml:space="preserve">Forest Path&#x000A;A narrow path between dark trees. The wooden bridge to the south is broken. The park is to the north.&#x000A;&#x000A;&gt;</result>
     <commentary xml:space="preserve"></commentary>
     <changed>NO</changed>
   </item>
