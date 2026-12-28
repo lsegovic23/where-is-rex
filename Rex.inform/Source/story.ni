@@ -8,6 +8,10 @@ When play begins:
 	say "It is late afternoon. You come home and find the garden gate wide open. Rex is gone! You have to find him before dark."
 	
 Home is a room. The description is "Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south."
+Figure of Home is the file "soba.jpg".
+After looking in Home for the first time:
+	display the Figure of Home;
+	continue the action.
 
 The Yard is south of Home. The description is "A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north."
 
@@ -32,6 +36,10 @@ After taking the backpack for the first time:
     say "You put on your backpack. Now your hands are free for other things."
 
 The drawer is in Home. It is a closed and openable container. It is scenery. The description is "An old wooden drawer. Who knows what's inside?"
+Figure of the drawer is the file "ladica.jpg".
+After opening the drawer for the first time:
+	display the Figure of the drawer;
+	continue the action.
 
 Some batteries are in the drawer. The description is "Two fresh batteries at full charge."
 
