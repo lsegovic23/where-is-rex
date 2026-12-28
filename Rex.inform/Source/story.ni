@@ -6,7 +6,7 @@ Release along with the introductory booklet.
 
 When play begins:
 	say "It is late afternoon. You come home and find the garden gate wide open. Rex is gone! You have to find him before dark."
-
+	
 Home is a room. The description is "Your cosy home. Rex's empty basket is by the wall, next to an old drawer. The yard is to the south."
 
 The Yard is south of Home. The description is "A small garden with thick bushes. The gate to Maple Street is wide open to the south. Your house is to the north."
@@ -192,6 +192,32 @@ Every turn when Rex is leashed and the location of Rex is not the location of th
 	move Rex to the location of the player;
 	say "Rex follows you, wagging his tail."
 
-Every turn when Rex is leashed and the player is in Home:
-	end the story finally saying "You brought Rex home!"
+When play begins:
+	now the time of day is 5:00 PM;
+	now the right hand status line is "[time of day]".
 	
+Every turn:
+	increase the time of day by 1 minute;
+
+Dusk is a scene. Dusk begins when the time of day is after 6:29 PM.
+
+When Dusk begins:
+	say "The sun is setting. The streets are getting quiet. You should hurry."
+
+Nightfall is a scene. Nightfall begins when the time of day is after 6:59 PM.
+
+When Nightfall begins:
+	now the Yard is dark;
+	now the Park is dark;
+	now the Forest Path is dark;
+	now Old Mill is dark;
+	say "Night has fallen. You will need your flashlight outside."
+
+Every turn:
+	if the time of day is after 7:59 PM:
+		end the story saying "It's too late. Rex is lost for the night.";
+	otherwise if the Rex is leashed and the player is in Home:
+		if the time of day is before 7:00 PM:
+			end the story finally saying "You brought Rex home before dark!";
+		otherwise:
+			end the story finally saying "Rex is home safe, although it is already night."
