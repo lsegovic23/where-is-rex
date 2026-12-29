@@ -16,7 +16,7 @@ Source code is in 'Rex.inform/Source/story.ni' and can be translated inside the 
 
 ## How to play
 
-You are writing instructions on english.
+You are writing instructions in english.
 
 - Moving around: 'n', 's', 'e', 'w'
 - Looking: 'look', 'examine/x [object]'
