@@ -35,9 +35,9 @@ You are writing instructions in english.
 GNU General Public Licence v3.0, see file named 'LICENSE'.
 
 ## Sounds
-- "dog tripple bark", author crazymonke9, [LINK](https://freesound.org/people/crazymonke9/sounds/418108/), license CC BY 4.0
+- "dog tripple bark", author crazymonke9, [LINK](https://freesound.org/people/crazymonke9/sounds/418108/), licence CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/), formatted into .ogg
-- "Dog Panting Loop", author qubodup, [LINK](https://freesound.org/people/qubodup/sounds/827433/), license CC0 1.0
-- "Outside Hammer", author sgrowe, [LINK](https://freesound.org/people/sgrowe/sounds/342542/), license CC0 1.0
+- "Dog Panting Loop", author qubodup, [LINK](https://freesound.org/people/qubodup/sounds/827433/), licence CC0 1.0
+- "Outside Hammer", author sgrowe, [LINK](https://freesound.org/people/sgrowe/sounds/342542/), licence CC0 1.0
 
 Sounds and images are not covered by the GPL license of this repository.
